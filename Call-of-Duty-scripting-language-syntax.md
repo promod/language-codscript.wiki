@@ -80,3 +80,11 @@ Additional keywords were added
 
 * breakpoint
 * waittillframeend
+
+# Developer comments
+
+Developer comments use syntax `/# ... #/` and the code is being used from those if the `developer` cvar has a nonzero value. The comments can be wrapped around single function definitions or code inside function definitions. Developer comments may not contain a wait statement. Functions that have been defined inside developer comments cannot be referenced in code that is not inside a developer comment.
+
+## Call of Duty 2
+
+Since Call of Duty 2 function definitions can be wrapped around multiple function definitions.
