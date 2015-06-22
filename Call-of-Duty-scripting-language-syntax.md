@@ -21,8 +21,6 @@ There are two types of comments. Comments work anywhere except inside strings. B
 
 # File structure
 
-## Call of Duty
-
 A file can contain in any order function definitions, #using_animtree statements and function definitions inside a developer comment block (each function has to be inside its own developer comment block).
 
 # Function definition
@@ -54,6 +52,31 @@ Identifiers are sequences of ASCII code points 65-90 (A-Z), 97-122 (a-z), 48-57 
 ## Reserved keywords
 
 Following keywords are reserved and may not be used as identifiers (case sensitive)
+* break
+* case
+* continue
+* default
+* else
+* endon
+* false
+* for
+* game
+* if
+* level
+* notify
 * return
+* self
+* switch
+* thread
+* true
+* undefined
 * wait
-* ...
+* waittill
+* while
+
+### Call of Duty 2
+
+Additional keywords were added
+
+* breakpoint
+* waittillframeend
